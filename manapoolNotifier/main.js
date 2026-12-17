@@ -33,14 +33,11 @@ Game.registerMod("manapool notify", {
         let Config = {
             // The amount of time that must pass before the sound can play again.
             TIME_BEFORE_NEXT_SOUND: 300,
-            SOUND_PATH: "",
-            NOTIFY_IN_IDLE_PLAYSTYLE_ONLY: true,
+            SOUND_PATH: "choir.mp3",
+            NOTIFY_IN_IDLE_PLAYSTYLE_ONLY: false,
             REPEAT_NOTIFY: false,
             VOLUME: 1.0,
         };
-        // =======================================================
-        //              End Configuration Section
-        // =======================================================
 
         let GameState = {
             LOADING: 0,
@@ -117,7 +114,7 @@ Game.registerMod("manapool notify", {
                     saveData.alreadyNotified = true;
 
                 saveData.remainingTime = Config.TIME_BEFORE_NEXT_SOUND*Game.fps;
-                Game.Notify("Mana Pool Notifier", "Mana pool is full.", Game.GetIcon("Wizard tower",1), 3, false);
+                Game.Notify("Mana Pool Notifier", "Mana pool is full.", Game.GetIcon("Wizard tower",1), 6, false);
                 doSound = true;
             }
 
