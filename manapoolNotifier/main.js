@@ -24,7 +24,12 @@ Game.registerMod("manapool notify", {
         //      - Indicates whether the notification sound will
         //        repeat itself every TIME_BEFORE_NEXT_SOUND seconds
         //        as long as the mana pool is still full.
-
+        //
+        //  If downloading from the repository directly, don't forget to
+        //  set the SOUND_PATH field to the relative directory of a desired
+        //  sound file. The Steam version has the SOUND_PATH field set by
+        //  default.
+        // =======================================================
         let Config = {
             // The amount of time that must pass before the sound can play again.
             TIME_BEFORE_NEXT_SOUND: 300,
@@ -33,6 +38,9 @@ Game.registerMod("manapool notify", {
             REPEAT_NOTIFY: false,
             VOLUME: 1.0,
         };
+        // =======================================================
+        //              End Configuration Section
+        // =======================================================
 
         let GameState = {
             LOADING: 0,
