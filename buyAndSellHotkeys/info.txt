@@ -1,0 +1,12 @@
+{
+	"Name": "Buy and Sell Hotkeys",
+	"ID": "hotkey buy sell",
+	"Author": "MyPad",
+	"Description": "Switch to buying / selling a building with the press of a key.",
+	"ModVersion": 1,
+	"GameVersion": 2.053,
+	"Date": "17/12/2026",
+	"Dependencies": [],
+	"Disabled": 0,
+	"AllowSteamAchievs": 1
+}
