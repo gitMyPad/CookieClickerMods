@@ -1,0 +1,12 @@
+{
+	"Name": "Manapool Notifier",
+	"ID": "manapool notify",
+	"Author": "MyPad",
+	"Description": "A mod that plays a jingle and notifies you that the mana pool is full. (Does not disable Steam Achievements.)",
+	"ModVersion": 1,
+	"GameVersion": 2.053,
+	"Date": "16/12/2026",
+	"Dependencies": [],
+	"Disabled": 1,
+	"AllowSteamAchievs": 1
+}
